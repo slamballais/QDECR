@@ -14,7 +14,7 @@
         "Annet Dijkzeul",
         "Yingzhe Zhang",
         "Isabel K. Schuurmans",
-        "Charlotte AM Cecil",
+        "Charlotte A. M. Cecil",
         "Phil Hyoun Lee",
         "Ryan L. Muetzel",
         "Henning W. Tiemeier"
@@ -50,7 +50,7 @@
         "Aleks Stolicyn",
         "Janie Corley",
         "Karen J. Ferguson",
-        "Maria del Carmen Valdés Hernández",
+        "María Valdés Hernández",
         "Susana Muñoz Maniega",
         "Tom C. Russ",
         "Michelle Luciano",
@@ -61,7 +61,7 @@
         "Simon R. Cox"
       ],
       "venue": "Translational Psychiatry",
-      "type": "article"
+      "type": "review"
     },
     {
       "id": "W4411507540",
@@ -72,7 +72,7 @@
         "Rosa H. Mulder",
         "Bing Xu",
         "Mònica López-Vicente",
-        "Marian H. Bakermans-Kranenburg",
+        "Marian J. Bakermans‐Kranenburg",
         "Marinus H. van IJzendoorn",
         "Henning W. Tiemeier",
         "Ryan L. Muetzel"
@@ -108,30 +108,15 @@
       "type": "preprint"
     },
     {
-      "id": "W4405641072",
-      "doi": "10.1101/2024.12.17.628670",
-      "title": "Brain maps of general cognitive function and spatial correlations with neurobiological cortical profiles",
+      "id": "W7164462687",
+      "doi": null,
+      "title": "Determinants of brain health across the lifespan:Stress, mental health and mechanisms",
       "year": 2024,
       "authors": [
-        "Joanna E. Moodie",
-        "Colin R. Buchanan",
-        "Anna Elisabeth Fürtjes",
-        "Eleanor L.S. Conole",
-        "Aleks Stolicyn",
-        "Janie Corley",
-        "Karen J. Ferguson",
-        "Maria del Carmen Valdés Hernández",
-        "Susana Muñoz Maniega",
-        "Tom C. Russ",
-        "Michelle Luciano",
-        "Heather Clare Whalley",
-        "Mark E. Bastin",
-        "Joanna Marguerite Wardlaw",
-        "Ian J. Deary",
-        "Simon R. Cox"
+        "Isabel K. Schuurmans"
       ],
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
-      "type": "preprint"
+      "venue": "EUR Research Repository (Erasmus University Rotterdam)",
+      "type": "dissertation"
     },
     {
       "id": "W4403213674",
@@ -202,6 +187,17 @@
       "type": "article"
     },
     {
+      "id": "W7113335535",
+      "doi": null,
+      "title": "Adverse Experiences, Psychopathology, and Brain Morphology in Longitudinal Cohort Studies",
+      "year": 2023,
+      "authors": [
+        "Kim, Hannah Hayoung"
+      ],
+      "venue": "Digital Access to Scholarship at Harvard (DASH) (Harvard University)",
+      "type": "dissertation"
+    },
+    {
       "id": "W4379376208",
       "doi": "10.1007/s12519-023-00732-8",
       "title": "Brain structure underlying the empathizing–systemizing difference in children with autism spectrum disorder",
@@ -229,7 +225,7 @@
       "authors": [
         "Yuchan Mou",
         "Elisabet Blok",
-        "Mónica Barroso",
+        "Monica Barroso",
         "Pauline W. Jansen",
         "Tonya J.H. White",
         "Trudy Voortman"
@@ -287,38 +283,6 @@
       ],
       "venue": "JAMA Network Open",
       "type": "article"
-    },
-    {
-      "id": "W4281677564",
-      "doi": "10.21203/rs.3.rs-1622356/v1",
-      "title": "Associations of dietary patterns with brain morphology in children: Results from a prospective population-based study",
-      "year": 2022,
-      "authors": [
-        "Yuchan Mou",
-        "Elisabet Blok",
-        "Monica Barroso",
-        "Pauline W. Jansen",
-        "Tonya J.H. White",
-        "Trudy Voortman"
-      ],
-      "venue": "Research Square",
-      "type": "preprint"
-    },
-    {
-      "id": "W4225394107",
-      "doi": "10.1101/2022.05.03.22274414",
-      "title": "Attention Deficit Hyperactivity Disorder Symptoms and Brain Morphology: Examining Confounding Bias",
-      "year": 2022,
-      "authors": [
-        "Lorenza Dall’Aglio",
-        "Hannah Hayoung Kim",
-        "Sander Lamballais",
-        "Jeremy Alexander Labrecque",
-        "Ryan L. Muetzel",
-        "Henning W. Tiemeier"
-      ],
-      "venue": "medRxiv",
-      "type": "preprint"
     },
     {
       "id": "W4308637228",
@@ -383,26 +347,6 @@
     },
     {
       "id": "W4281923042",
-      "doi": "10.1101/2022.05.25.493390",
-      "title": "Variation in glutamate and GABA genes and their association with brain structure and chemistry in autism",
-      "year": 2022,
-      "authors": [
-        "Jilly Naaijen",
-        "Martina Arenella",
-        "Helge J. Zöllner",
-        "Nicolaas A.J. Puts",
-        "David J Lythgoe",
-        "Daniel Brandeis",
-        "Sarah Durston",
-        "Geert Poelmans",
-        "I. Hyun Ruisch",
-        "Jan K. Buitelaar"
-      ],
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
-      "type": "preprint"
-    },
-    {
-      "id": "W4285129253",
       "doi": "10.2139/ssrn.4122065",
       "title": "Variation in Glutamate and GABA Genes and Their Association with Brain Structure and Chemistry in Autism",
       "year": 2022,
@@ -420,35 +364,6 @@
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint"
-    },
-    {
-      "id": "W3161864457",
-      "doi": "10.20944/preprints202105.0324.v1",
-      "title": "Brain Morphology and Physical Symptoms: A Population-Neuroimaging Study in 13,250 Pre-Adolescents",
-      "year": 2021,
-      "authors": [
-        "Fernando Estévez‐López",
-        "Hannah Hayoung Kim",
-        "Mònica López-Vicente",
-        "Jeroen S. Legerstee",
-        "Manon H. J. Hillegers",
-        "Henning W. Tiemeier",
-        "Ryan L. Muetzel"
-      ],
-      "venue": "Preprints.org",
-      "type": "preprint"
-    },
-    {
-      "id": "W3158050040",
-      "doi": "10.3389/fninf.2021.561689",
-      "title": "QDECR: A Flexible, Extensible Vertex-Wise Analysis Framework in R",
-      "year": 2021,
-      "authors": [
-        "Sander Lamballais",
-        "Ryan L. Muetzel"
-      ],
-      "venue": "Frontiers in Neuroinformatics",
-      "type": "article"
     }
   ]
 }
